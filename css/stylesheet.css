@@ -1,0 +1,74 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+}
+body{ font-family: "roboto" sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    background-color: #e9edf0;
+}
+.calc{
+    width: 300px;
+    border-radius: 5px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.display{
+    background-color: #77909d;
+    padding: 0.8rem;
+    height: 10rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    color: #fff;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.result{
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+.expression{
+    display: flex;
+}
+ .row{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    
+    
+}
+.item{
+    padding: 1.5rem;
+    color: #57666b;
+    background-color: #fff;
+
+    border-width: 0.8rem;
+    border-color: #ebebeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item.priority{
+    background-color: #e4e9ec;
+    border-color: #fff;
+    border-right: transparent;
+}
+.item.equals{
+    background-color: #ff6568;
+    color: #fff;
+    transform: scale(1.2);
+}
+.item.equals:hover{
+    background-color: #77909d;
+    cursor: pointer;
+    transform: rotate(360deg);
+}
+.item.item.priority.nas:hover{
+    background-color: #ff6568;
+    cursor: progress
+}
+
