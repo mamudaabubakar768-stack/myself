@@ -16,6 +16,7 @@ body{ font-family: "roboto" sans-serif;
     width: 300px;
     border-radius: 5px;
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border: 2px solid;
 }
 .display{
     background-color: #77909d;
@@ -51,6 +52,8 @@ body{ font-family: "roboto" sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
+     border-color: #ebebeb;
+     border: 1px solid gray;
 }
 .item.priority{
     background-color: #e4e9ec;
@@ -60,7 +63,7 @@ body{ font-family: "roboto" sans-serif;
 .item.equals{
     background-color: #ff6568;
     color: #fff;
-    transform: scale(1.2);
+    
 }
 .item.equals:hover{
     background-color: #77909d;
@@ -69,6 +72,6 @@ body{ font-family: "roboto" sans-serif;
 }
 .item.item.priority.nas:hover{
     background-color: #ff6568;
-    cursor: progress
+    cursor: pointer;
 }
 
